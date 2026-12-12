@@ -21,7 +21,7 @@ pip install torch numpy pandas onnx
 Python ≥ 3.9 and PyTorch ≥ 2.5 are required. The hardware flow uses Vitis HLS / Vivado 2024.1 and Riviera-PRO.
 
 ## Datasets
-[TIMIT-DARPA](https://catalog.ldc.upenn.edu/LDC93S1), [CENSREC-1-C](https://research.nii.ac.jp/src/en/CENSREC-1-C.html), and [ATCO2](https://www.atco2.org/), resampled to 8 kHz.
+[TIMIT-DARPA](https://catalog.ldc.upenn.edu/LDC93S1), [CENSREC-1-C](https://research.nii.ac.jp/src/en/CENSREC-1-C.html), and [ATCO2](https://www.atco2.org/). TIMIT and ATCO2 must be resampled to 8 kHz.
 
 ## Usage examples
 ```bash
