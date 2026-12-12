@@ -1,0 +1,2 @@
+# set_property -dict { PACKAGE_PIN E3    IOSTANDARD LVCMOS33 } [get_ports SYS_CLK_I]; #IO_L12P_T1_MRCC_35 Sch=gclk[100]
+# create_clock -add -name sys_clk_pin -period 2.50 -waveform {0 1.25} [get_ports SYS_CLK_I];
